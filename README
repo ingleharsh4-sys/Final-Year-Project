@@ -1,0 +1,61 @@
+
+# Runway Detection and Localization Using Deep Learning
+
+## 1. Introduction
+This project focuses on detecting and localizing airport runways
+from aerial images using Deep Learning techniques.
+
+The system uses YOLOv8 for object detection to identify runway
+regions and determine their location in images.
+
+## 2. Objectives
+- Detect airport runways from aerial images.
+- Localize detected runways using bounding boxes.
+- Explore deep learning-based runway detection.
+- Support potential UAV and autonomous landing applications.
+
+## 3. Technologies Used
+- Python
+- YOLOv8
+- OpenCV
+- PyTorch
+- CNN
+- NumPy
+- Deep Learning
+
+## 4. Project Structure
+- dataset/ - Dataset and annotations
+- src/ - Source code
+- models/ - Trained model information
+- results/ - Detection outputs
+- notebooks/ - Experiments
+- documentation/ - Project reports and diagrams
+
+## 5. Project Workflow
+1. Dataset Collection
+2. Data Annotation
+3. Data Preprocessing
+4. Model Training
+5. Runway Detection
+6. Localization
+7. Model Evaluation
+
+## 6. Installation
+
+Clone the repository:
+
+git clone https://github.com/ingleharsh4-sys/Final-Year-Project.git
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+## 7. Project Status
+Under Development.
+
+## 8. Contributors
+Add project team members here.
+
+## 9. License
+To be decided.
+

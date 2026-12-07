@@ -1,0 +1,34 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+runs/
+wandb/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Dataset
+dataset/
+data/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
